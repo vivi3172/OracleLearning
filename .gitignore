@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.dmp
+*.log
+*.bak
+# 可能含連線資訊，不要提交
+*.env
+tnsnames.ora
+sqlnet.ora
+wallet/
