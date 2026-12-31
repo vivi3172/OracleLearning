@@ -17,3 +17,51 @@ div.diagram { overflow-x: auto; text-align: center; margin: 1.5em 0; }
 div.diagram svg { height: auto; }
 pre.diagram { white-space: pre-wrap; padding: 12px; }
 .markdown-section blockquote p { font-weight: 400; }
+
+/* 暗色主題 */
+:root {
+  color-scheme: dark;
+  --theme-color: #ff9d76;
+  --bg: #15181d; --panel: #1b1f26; --raised: #232830; --line: #363d48;
+  --text: #d5dae1; --strong: #f1f4f8; --muted: #a3acb9;
+}
+html, body, .sidebar, .content { background: var(--bg); color: var(--text); }
+body #app { color: var(--text); }
+.sidebar { background: var(--panel); border-right: 1px solid var(--line); }
+.sidebar ul li a, .sidebar .app-name-link, .app-name-link { color: var(--text); }
+.sidebar ul li a:hover, .sidebar ul li.active > a { color: var(--theme-color); }
+.sidebar li, .sidebar p { color: var(--strong); }
+.sidebar-toggle, body.close .sidebar-toggle { background: var(--panel); }
+.sidebar-toggle span { background: var(--theme-color); }
+.sidebar .search { border-bottom: 1px solid var(--line); }
+.sidebar .search input { background: var(--raised); color: var(--text); border: 1px solid var(--line); }
+.sidebar .search input::placeholder { color: var(--muted); }
+.sidebar .search h2, .sidebar .search a { color: var(--strong); }
+.sidebar .search p { color: var(--muted); }
+.sidebar .search .matching-post { border-bottom-color: var(--line); }
+.search .search-keyword { color: var(--theme-color); }
+.markdown-section :is(h1, h2, h3, h4, h5, h6, strong, summary), .markdown-section :is(h1, h2, h3, h4) a.anchor { color: var(--strong); }
+.markdown-section :is(p, li, td, th, ul, ol, details) { color: var(--text); }
+.markdown-section a { color: var(--theme-color); }
+.markdown-section a strong { color: inherit; }
+.markdown-section .anchor span { color: var(--strong); }
+.markdown-section :is(td, th) { border-color: var(--line); }
+.markdown-section th { background: var(--raised); color: var(--strong); }
+.markdown-section tr { background: var(--bg); border-top-color: var(--line); }
+.markdown-section tr:nth-child(2n) { background: var(--panel); }
+.markdown-section blockquote { background: var(--panel); padding: 2px 20px; }
+.markdown-section blockquote p { color: var(--muted); }
+.markdown-section hr { border-color: var(--line); }
+.markdown-section details { border-color: var(--line); background: var(--panel); }
+.markdown-section code { background: var(--raised); color: #ffc49b; }
+.markdown-section pre { background: #0f1216; border: 1px solid var(--line); border-radius: 6px; }
+.markdown-section pre > code { background: none; color: var(--text); }
+.markdown-section pre::after { color: var(--muted); }
+.token { background: none !important; }
+.token:is(.comment, .prolog) { color: #93a0b0; }
+.token:is(.keyword, .important) { color: #8ab8ff; }
+.token:is(.string, .attr-value) { color: #a5d89a; }
+.token:is(.number, .boolean, .constant) { color: #f2b880; }
+.token:is(.function, .builtin, .class-name) { color: #d6b4ff; }
+.token:is(.operator, .punctuation) { color: #b9c2ce; }
+.token:is(.variable, .parameter, .property) { color: #86d9d3; }

@@ -5,7 +5,7 @@
     return mermaidReady || (mermaidReady = new Promise(function (ok, fail) {
       var s = document.createElement('script');
       s.src = 'assets/vendor/mermaid.min.js';
-      s.onload = function () { mermaid.initialize({ startOnLoad: false }); ok(); };
+      s.onload = function () { mermaid.initialize({ startOnLoad: false, theme: 'dark' }); ok(); };
       s.onerror = fail;
       document.head.appendChild(s);
     }));
