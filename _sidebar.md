@@ -1,0 +1,73 @@
+- [首頁](/README.md)
+- 開始學習
+  - [學習計畫](/00-Learning-Roadmap/Learning-Plan.md)
+  - [學習檢查表](/00-Learning-Roadmap/Learning-Checklist.md)
+  - [課程內容對照表](/00-Learning-Roadmap/Course-Knowledge-Mapping.md)
+  - [官方課程大綱](/00-Learning-Roadmap/Course-Outline.md)
+- Linux
+  - [Linux 檔案系統、使用者與權限](/01-Linux/01-Filesystem-and-Permissions.md)
+  - [Shell、環境變數與 vi](/01-Linux/02-Shell-and-Oracle-Environment.md)
+  - [程序、資源、網路與 Log 排查](/01-Linux/03-Process-Resource-Network-Logs.md)
+- SQL
+  - [Oracle SQL 基礎](/02-SQL/01-SQL-Fundamentals.md)
+  - [交易、鎖定與讀取一致性](/02-SQL/02-Transactions-Locks-Read-Consistency.md)
+  - [Constraint、Index 與 Execution Plan](/02-SQL/03-Constraints-Indexes-Execution-Plans.md)
+  - [Oracle 與 MSSQL 差異比較](/02-SQL/04-Oracle-vs-MSSQL.md)
+- PL/SQL
+  - [PL/SQL 基礎](/03-PLSQL/01-PLSQL-Fundamentals.md)
+  - [Procedure、Function、Package 與 Trigger](/03-PLSQL/02-Stored-Program-Units.md)
+- 核心架構
+  - [Instance、Database、記憶體與背景程序](/04-Oracle-Architecture/01-Instance-and-Database.md)
+  - [實體檔案、Redo、Undo、SCN 與 Checkpoint](/04-Oracle-Architecture/02-Files-Redo-Undo-SCN.md)
+  - [參數檔、啟動與關閉](/04-Oracle-Architecture/03-Parameters-Startup-Shutdown.md)
+  - [一句 SQL 的完整旅程](/04-Oracle-Architecture/04-SQL-Execution-Flow.md)
+- Multitenant
+  - [Multitenant 架構：CDB 與 PDB](/05-Multitenant/01-CDB-PDB-Architecture.md)
+  - [PDB 的建立、複製、插拔與管理](/05-Multitenant/02-PDB-Management.md)
+- 儲存空間
+  - [Tablespace、Datafile 與邏輯儲存結構](/06-Storage/01-Tablespace-and-Datafile.md)
+  - [空間使用、回收與 Undo 管理](/06-Storage/02-Space-and-Undo-Management.md)
+  - [ASM、OMF 與 FRA](/06-Storage/03-ASM-OMF-FRA.md)
+- 網路與連線
+  - [Oracle Net 與 Listener](/07-Network/01-Oracle-Net-and-Listener.md)
+  - [命名方法、Shared Server 與連線排錯](/07-Network/02-Naming-SharedServer-Troubleshooting.md)
+- 使用者與安全
+  - [使用者、權限與角色](/08-Security/01-Users-Privileges-Roles.md)
+  - [Profile、資源限制與稽核](/08-Security/02-Profiles-and-Auditing.md)
+- 物件與資料字典
+  - [資料庫物件](/09-Database-Objects/01-Schema-Objects.md)
+  - [資料字典與動態效能視圖](/09-Database-Objects/02-Data-Dictionary.md)
+- 安裝、維護與監控
+  - [安裝、DBCA 與手動建庫](/10-Administration/01-Install-DBCA-CreateDatabase.md)
+  - [OPatch、RU 與 datapatch](/10-Administration/02-Patching.md)
+  - [資料載入與傳輸](/10-Administration/03-Data-Movement.md)
+  - [自動維護工作與維護窗口](/10-Administration/04-Automated-Maintenance.md)
+  - [監控、診斷與健康檢查](/10-Administration/05-Monitoring-and-Diagnostics.md)
+  - [SQL Tuning 與存取路徑](/10-Administration/06-SQL-Tuning-Basics.md)
+- 備份與高可用
+  - [RMAN 備份基礎](/11-Backup-Recovery-HA/01-RMAN-Backup.md)
+  - [Restore、Recover 與 Flashback](/11-Backup-Recovery-HA/02-Recovery-and-Flashback.md)
+  - [高可用：Data Guard、RAC 與 GoldenGate](/11-Backup-Recovery-HA/03-DataGuard-RAC-GoldenGate.md)
+- 23ai／26ai
+  - [19c／23ai／26ai 版本差異](/12-Oracle-23ai-26ai/01-Version-Comparison.md)
+  - [DBA 必知的新功能](/12-Oracle-23ai-26ai/02-DBA-New-Features.md)
+  - [AI Vector Search、JSON Duality 與 Property Graph](/12-Oracle-23ai-26ai/03-AI-Vector-JSON-Graph.md)
+- 查詢
+  - [英文名詞字典](/13-Glossary/DBA-Glossary.md)
+  - [縮寫速查表](/13-Glossary/Abbreviations.md)
+  - [易混淆概念](/13-Glossary/Common-Confusions.md)
+  - [Linux 指令](/14-Cheat-Sheets/Linux-Commands.md)
+  - [SQL 與 PL/SQL](/14-Cheat-Sheets/Oracle-SQL.md)
+  - [DBA 管理指令](/14-Cheat-Sheets/DBA-Administration.md)
+  - [排錯手冊](/18-Troubleshooting/README.md)
+  - [官方文件](/19-References/Official-Documentation.md)
+- 練習與測驗
+  - [實作練習](/15-Labs/README.md)
+  - [測驗總覽](/16-Quizzes/README.md)
+  - [P0 總測驗](/16-Quizzes/01-P0-Readiness.md)
+  - [情境題](/16-Quizzes/02-Scenarios.md)
+  - [名詞快問快答](/16-Quizzes/03-Term-Drill.md)
+- 紀錄
+  - [課堂筆記](/17-Class-Notes/README.md)
+  - [實作紀錄](/15-Labs/records/README.md)
+  - [建置進度](/PROGRESS.md)

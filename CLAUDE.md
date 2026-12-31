@@ -40,7 +40,8 @@
 
 - 內部連結使用相對路徑。移動或改名檔案時，更新所有連結。
 - 圖使用 Mermaid。節點文字含標點時加雙引號，換行用 `<br>`。
-- 新增章節時同步更新：`README.md` 章節表、`Course-Knowledge-Mapping.md`、`Learning-Checklist.md`、前後章節的導覽連結、字典。
+- 網站由 `index.html`（docsify）直接讀取 Markdown，不需建置。目錄在 `_sidebar.md`，連結以 `/` 開頭。
+- 新增章節時同步更新：`README.md` 章節表、`_sidebar.md`、`Course-Knowledge-Mapping.md`、`Learning-Checklist.md`、前後章節的導覽連結、字典。
 
 ## 常見任務
 

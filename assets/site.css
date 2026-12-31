@@ -1,0 +1,19 @@
+:root { --theme-color: #b3402a; }
+body { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; color: #2b2f33; }
+.sidebar { font-size: 14px; }
+.sidebar ul li a { white-space: normal; line-height: 1.7; }
+.sidebar-nav > ul > li > p, .sidebar-nav > ul > li { font-weight: 600; }
+.sidebar-nav ul ul { font-weight: 400; }
+.markdown-section { max-width: 960px; padding: 30px 24px 60px; }
+.markdown-section code, .markdown-section pre > code { font-family: Consolas, Menlo, "Noto Sans Mono CJK TC", monospace; }
+.markdown-section pre > code { font-size: 13px; line-height: 1.5; }
+.table-wrap { overflow-x: auto; margin: 1em 0; }
+.markdown-section table { display: table; margin: 0; width: 100%; }
+.markdown-section td, .markdown-section th { text-align: left; vertical-align: top; min-width: 4em; }
+.markdown-section td a { overflow-wrap: anywhere; }
+.markdown-section details { border: 1px solid #ddd; border-radius: 6px; padding: 8px 14px; margin: 1em 0; }
+.markdown-section summary { cursor: pointer; font-weight: 600; }
+div.diagram { overflow-x: auto; text-align: center; margin: 1.5em 0; }
+div.diagram svg { height: auto; }
+pre.diagram { white-space: pre-wrap; padding: 12px; }
+.markdown-section blockquote p { font-weight: 400; }

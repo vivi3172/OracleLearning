@@ -49,7 +49,8 @@ for f in files:
             continue
         links += 1
         path, _, frag = target.partition("#")
-        dest = (f.parent / path).resolve() if path else f
+        base = ROOT if path.startswith("/") else f.parent   # /開頭代表 repository 根目錄
+        dest = (base / path.lstrip("/")).resolve() if path else f
         if not dest.exists():
             errors.append(f"{rel}: 連結不存在 {target}")
         elif frag and dest.suffix == ".md" and frag not in anchors(dest):
